@@ -9,7 +9,6 @@ sencillo para una aplicación Java con Spring Boot y Maven.
 
 ## Parte 1 - CI
 
-```YML
 name: Build and test of Java Project
 on: [push]
 jobs:
@@ -23,7 +22,6 @@ jobs:
          java-version: 1.8
      - name: Build with Maven
        run: mvn -B package --file pom.xml
-```
 
 ## Parte 2 - CD 
 ### Resolución de problemas con la suscripción de Estudiantes 
